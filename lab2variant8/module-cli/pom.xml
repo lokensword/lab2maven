@@ -18,6 +18,27 @@
     <maven.compiler.target>21</maven.compiler.target>
   </properties>
 
+  <profiles>
+    <profile>
+      <id>development</id>
+      <activation>
+        <activeByDefault>true</activeByDefault>
+      </activation>
+      <properties>
+        <build.mode>DEV</build.mode>
+        <maven.compiler.debug>true</maven.compiler.debug>
+      </properties>
+    </profile>
+  
+    <profile>
+      <id>production</id>
+        <properties>
+          <build.mode>PROD</build.mode>
+          <maven.compiler.debug>false</maven.compiler.debug>
+        </properties>
+    </profile>
+  </profiles>
+
   <dependencies>
     <dependency>
       <groupId>by.gstu.project</groupId>

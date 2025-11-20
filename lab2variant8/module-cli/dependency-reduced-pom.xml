@@ -31,6 +31,22 @@
       </plugin>
     </plugins>
   </build>
+  <profiles>
+    <profile>
+      <id>development</id>
+      <properties>
+        <maven.compiler.debug>true</maven.compiler.debug>
+        <build.mode>DEV</build.mode>
+      </properties>
+    </profile>
+    <profile>
+      <id>production</id>
+      <properties>
+        <maven.compiler.debug>false</maven.compiler.debug>
+        <build.mode>PROD</build.mode>
+      </properties>
+    </profile>
+  </profiles>
   <dependencies>
     <dependency>
       <groupId>junit</groupId>

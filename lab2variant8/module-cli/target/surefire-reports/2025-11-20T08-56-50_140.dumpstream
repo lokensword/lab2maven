@@ -1,4 +1,4 @@
-# Created at 2025-11-20T08:45:10.933
+# Created at 2025-11-20T08:56:51.525
 Boot Manifest-JAR contains absolute paths in classpath 'E:\Study\ISDST\lab2\lab2variant8\module-cli\target\test-classes'
 Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
 'other' has different root
